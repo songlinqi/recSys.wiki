@@ -2,3 +2,4 @@
 2. Rank aggregation.
 3. RS using LSTM. 
 4. Time series.
+5. Regression, random forest.
